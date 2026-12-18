@@ -4,4 +4,4 @@ FastAPI backend for StockDaddy Terminal — live NGX market data, virtual-portfo
 
 ## Data Sources
 
-[Equibless](https://equibless.com): stock market data API.
+[Equibles](https://equibles.com): stock market data API.
